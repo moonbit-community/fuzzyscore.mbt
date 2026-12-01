@@ -11,7 +11,3 @@ license = "Apache-2.0"
 keywords = [ ]
 
 description = ""
-
-options(
-  "alert-list": "+test_import_all",
-)

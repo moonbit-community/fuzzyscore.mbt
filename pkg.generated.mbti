@@ -2,9 +2,9 @@
 package "bobzhang/fuzzyscore"
 
 // Values
-pub fn vscode_fuzzy_score(String, Int, String, Int, Bool) -> (Int, Array[Int])
+pub fn vscode_fuzzy_score(String, Int32, String, Int32, Bool) -> (Int32, Array[Int32])
 
-pub fn vscode_fuzzy_score_simple(String, String, Bool) -> (Int, Array[Int])
+pub fn vscode_fuzzy_score_simple(String, String, Bool) -> (Int32, Array[Int32])
 
 // Errors
 
